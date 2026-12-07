@@ -2,7 +2,7 @@
 
 This setup was tested on the LG G8X LM-G850EMW (mh2lm) with the August 12, 2026 AxionOS 2.8 Oneira Vanilla build and Droidspaces 7.3.0. It runs Umbrel inside Android. The boot image expects the same ROM and device. Keep a copy of your current working boot image so you can restore it from Fastboot.
 
-Download the boot image and the ARM64 Umbrel archive from the [preview release](https://github.com/dpksh22-art/umbrel-droidspaces-lg-g8x/releases/tag/v0.1.0-preview). Compare each SHA-256 hash with the release notes before using the files.
+Download the boot image and the ARM64 Umbrel archive from the [preview release](https://github.com/dpkQ/umbrel-droidspaces-lg-g8x/releases/tag/v0.1.0-preview). Compare each SHA-256 hash with the release notes before using the files.
 
 ## 1. Test the kernel from RAM
 
