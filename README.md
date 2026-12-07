@@ -13,7 +13,7 @@ Test the image using Fastboot temporary boot. In Droidspaces, open Settings, Req
 
 ## Container setup
 
-The phone test used an ARM64 Umbrel root filesystem adapted for Droidspaces. Import a prepared rootfs archive using **Containers → Add → Install from file**. This repo documents the setup and kernel options. Rootfs preparation is a separate prerequisite.
+The phone test used an ARM64 Umbrel root filesystem adapted for Droidspaces. Import a prepared rootfs archive using **Containers → Add → Install from file**. The [preview release](https://github.com/dpksh22-art/umbrel-droidspaces-lg-g8x/releases/tag/v0.1.0-preview) includes the adapted rootfs, boot image, and matching kernel source.
 
 The tested configuration used a 16 GiB sparse ext4 image on Android's F2FS storage and IPv4 NAT. The adapted rootfs expected the static container address 172.28.37.77. Start the container and browse to http://172.28.37.77/ from the phone.
 
