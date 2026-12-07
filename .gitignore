@@ -1,0 +1,9 @@
+*.img
+*.img.*
+*.kdz
+*.vhdx
+*.apk
+*.tar.*
+*.zip
+*.log
+.env*
