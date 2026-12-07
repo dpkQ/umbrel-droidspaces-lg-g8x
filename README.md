@@ -24,3 +24,5 @@ The tested configuration used a 16 GiB sparse ext4 image on Android's F2FS stora
 - An App Store install downloaded most of its image, but launching the app was not verified. Docker separately reported a permission error binding a network namespace for the Tor proxy.
 
 This is an independent device setup. Refer to the upstream [umbrelOS repository](https://github.com/getumbrel/umbrel) for licensing and releases.
+
+See the [installation guide](INSTALL.md) for temporary boot, container import, and permanent installation.
